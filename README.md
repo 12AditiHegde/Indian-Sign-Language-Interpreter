@@ -107,7 +107,7 @@ The model is an academic prototype and should not be considered a complete or gu
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/12AditiHegde/Indian-Sign-Language-Interpreter.git
 ```
 
 Navigate to the project directory:

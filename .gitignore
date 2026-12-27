@@ -1,0 +1,31 @@
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Dataset and generated files
+data/*
+!data/processed/
+data/processed/*
+!data/processed/label_classes_10class.json
+outputs/
+
+# Backup files
+backups/
+ADITI.zip
+app_backup.py
+app.py.before_bitrate_fix
+
+# IDE settings
+.vscode/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Ignore all model files
+models/*
+
+# Keep only the final 10-class model
+!models/isl_10class_best.keras
